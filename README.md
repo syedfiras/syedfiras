@@ -1,82 +1,40 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.syedfiras.dev/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./bhatkal.png">
+      <img src="./bhatkal.gif" width="100%" alt="Syed Firas — Full-stack and React Native developer in Bhatkal, India">
+    </picture>
+  </a>
+</p>
 
-# SYED FIRAS
+<p align="center">
+  <a href="https://www.syedfiras.dev/"><strong>Portfolio</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/syedfiras7/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:workwithfiras@gmail.com"><strong>Email</strong></a>
+</p>
 
-### React Native Developer | Full Stack Developer | Computer Science Student
+I’m **Firas**, a developer from Bhatkal, India. I build mobile apps with **React Native** and web apps with **Next.js** while studying computer science at AITM Bhatkal. I graduate in 2028.
 
-<a href="https://syedfiras.dev/">Portfolio</a> •
-<a href="https://www.linkedin.com/in/syedfiras7">LinkedIn</a> •
-<a href="mailto:syedfiras06@gmail.com">Email</a>
+## Selected work
 
-</div>
+**Interiora Studio**  
+I’m the sole developer behind Dream Space Interiors’ project management platform. Designers use it to prepare quotes, track materials and record payments. Clients can follow their projects through a dedicated portal.
 
----
+**[DisignX](https://www.disignx.in/)**  
+I designed and built the studio’s website with Next.js. Each service has its own page, and visitors can explore case studies before getting in touch.
 
-## About
+**[Hilya](https://hilya.co.in/)**  
+I built a jewellery catalogue for Kola Jewels & Crafts, with a focus on product photography and mobile browsing.
 
-3rd Year Computer Science student focused on building modern mobile and web applications.
+## Tech stack
 
-Currently working with React Native, Expo, TypeScript, Node.js, and Supabase, while exploring Java, Spring Boot, and AI-powered applications.
+| Area | Tools |
+| --- | --- |
+| Mobile | React Native, Expo, TypeScript |
+| Web | Next.js, React, Tailwind CSS |
+| Backend | Node.js, Express, Supabase |
+| Databases | PostgreSQL, MongoDB, MySQL |
 
----
-
-## Tech Stack
-
-### Languages
-
-JavaScript · TypeScript · Java · Python · C
-
-### Frontend & Mobile
-
-React · React Native · Expo · Next.js · Tailwind CSS
-
-### Backend & Database
-
-Node.js · Express · Supabase · MySQL
-
-### Tools
-
-Git · GitHub · VS Code · Figma · Postman
-
----
-
-## Current Focus
-
-- Production React Native applications
-- Scalable backend systems
-- REST APIs
-- Clean architecture
-- AI integration
-- Java & Spring Boot
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api?username=syedfiras&show_icons=true&theme=tokyonight&hide_border=true"
-/>
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedfiras&layout=compact&theme=tokyonight&hide_border=true"
-/>
-
-<br/>
-
-<img
-  src="https://streak-stats.demolab.com?user=syedfiras&theme=tokyonight&hide_border=true"
-/>
-
-</div>
-
----
-
-<div align="center">
-
-**Build. Ship. Improve. Repeat.**
-
-</div>
+I’m open to **paid remote roles and internships** in full-stack or mobile development. [Get in touch](mailto:workwithfiras@gmail.com).
